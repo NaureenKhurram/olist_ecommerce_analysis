@@ -75,15 +75,15 @@ The dashboard presents the findings across three pages:
 
 ### Sales Performance Overview
 
-![Sales Performance](power bi/screenshots/01_sales_performance.png)
+![Sales Performance](power_bi/screenshots/01_sales%20performance%20dashboard.png)
 
 ### Geography & Delivery Performance
 
-![Geography and Delivery](power bi/screenshots/02_geography_delivery.png)
+![Geography and Delivery](power_bi/screenshots/02_geography%20and%20delivery%20performance%20dashboard.png)
 
 ### Customer Satisfaction & Seller Performance
 
-![Customer Satisfaction and Seller Performance](power bi/screenshots/03_customer_satisfaction_seller_performance.png)
+![Customer Satisfaction and Seller Performance](power_bi/screenshots/03_customer%20satisfaction%20and%20seller%20performance.png)
 
 **Methodology & Important Definitions**
 
