@@ -73,6 +73,18 @@ The dashboard presents the findings across three pages:
 
 3.	Customer Satisfaction & Seller Performance – Review-score comparisons and seller-level delivery performance.
 
+### Sales Performance Overview
+
+![Sales Performance](power bi/screenshots/01_sales_performance.png)
+
+### Geography & Delivery Performance
+
+![Geography and Delivery](power bi/screenshots/02_geography_delivery.png)
+
+### Customer Satisfaction & Seller Performance
+
+![Customer Satisfaction and Seller Performance](power bi/screenshots/03_customer_satisfaction_seller_performance.png)
+
 **Methodology & Important Definitions**
 
 •	GMV: Calculated using the total value of individual product items sold, excluding freight. GMV should not be interpreted as profit or net revenue.
